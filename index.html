@@ -3,48 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#111111">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="An unofficial padel racket registry parody.">
+  <meta name="description" content="Padel racket registry parody. No personal data is collected.">
   <meta name="referrer" content="no-referrer">
-  <title>Padel Racket Registry</title>
+  <meta name="theme-color" content="#ffffff">
+  <title>Padel racket registry</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body>
-  <div class="top-strip">RACKET REGISTRY <span> / </span> COMMUNITY EDITION</div>
-  <header class="site-header">
-    <a class="wordmark" href="./" aria-label="Padel Club home">PADEL<span>.</span><small>CLUB</small></a>
-    <a class="registry-link" href="https://allforpadel.com/en/inf/54-padel-racket-registry" rel="noopener noreferrer">Official registry <span aria-hidden="true">↗</span></a>
-  </header>
-  <main>
-    <div class="section-label">PADEL / RACKET REGISTRY</div>
-    <section class="registry" aria-labelledby="heading">
-      <div class="panel-content">
-        <h1 id="heading">PADEL RACKET<br class="mobile-break"> REGISTRY</h1>
-        <p class="intro">Welcome to the racket registration experience.</p>
-        <div class="player">
-          <video id="video" aria-label="Rick Astley music video" playsinline webkit-playsinline autoplay muted loop controls preload="auto" poster="assets/poster.jpg">
-            <source src="assets/rickroll.mp4" type="video/mp4">
-            Your browser does not support video playback.
-          </video>
-          <div class="player-error" id="player-error" hidden>Video unavailable. <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" rel="noopener noreferrer">Watch on YouTube</a></div>
-        </div>
-        <button id="sound" class="sound-button" type="button" aria-controls="video">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5ZM15 9a4 4 0 0 1 0 6M18 5a9 9 0 0 1 0 14"/></svg>
-          <span id="sound-label">PLAY WITH SOUND</span>
-        </button>
-        <p class="disclaimer">Unofficial parody · No registration or personal data collected.</p>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="footer-inner">
-      <span class="footer-mark">PADEL<span>.</span> CLUB</span>
-      <span>Made for the love of the game.</span>
-      <a href="https://allforpadel.com/en/inf/54-padel-racket-registry" rel="noopener noreferrer">Looking for the real registration?</a>
+<header id="header">
+  <div class="header-nav">
+    <a class="promo" href="https://allforpadel.com/en/inf/32-afp-crew" rel="noopener noreferrer">JOIN THE AFP CREW AND SAVE 15% ON YOUR NEXT PURCHASE</a>
+    <a class="country" href="https://allforpadel.com/en/" rel="noopener noreferrer">Send to: <span class="flag" aria-label="Spain"></span> España</a>
+  </div>
+  <div class="mobile-main-bar">
+    <details class="mobile-menu"><summary class="m-nav-btn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 5h20v3H2zM2 11h20v3H2zM2 17h20v3H2z"/></svg><span>Menu</span></summary><nav aria-label="Menu"><ul><li><a href="https://allforpadel.com/en/110-new-collection" rel="noopener noreferrer">NEW COLLECTION 2027</a></li><li><a href="https://allforpadel.com/en/61-padel" rel="noopener noreferrer">PRODUCTS</a></li><li><a href="https://allforpadel.com/en/inf/259-jugadores-adidas" rel="noopener noreferrer">OUR PLAYERS</a></li><li><a href="https://allforpadel.com/en/blog" rel="noopener noreferrer">NEWS</a></li><li><a href="https://allforpadel.com/en/inf/32-afp-crew" rel="noopener noreferrer">COMMUNITY</a></li><li><a href="https://allforpadel.com/en/inf/160-home" rel="noopener noreferrer">ADIDAS PADEL TOUR</a></li><li><a href="https://allforpadel.com/en/57-outlet" rel="noopener noreferrer">BLACK FRIDAY</a></li></ul></nav></details>
+    <a class="m-nav-btn" href="https://allforpadel.com/en/module/iqitsearch/searchiqit" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M10 2a8 8 0 1 0 5 14.25L21 22l2-2-5.8-5.7A8 8 0 0 0 10 2zm0 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg><span>Search</span></a>
+    <a class="logo" href="https://allforpadel.com/en/" rel="noopener noreferrer"><img src="assets/adidas-logo.png" width="79" height="43" alt="adidas Padel"></a>
+    <a class="m-nav-btn" href="https://allforpadel.com/en/my-account" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM3 19c0-4 3.5-6 7-6h4c3.5 0 7 2 7 6v3H3z"/></svg><span>Sign in</span></a>
+    <a class="m-nav-btn" href="https://allforpadel.com/en/cart?action=show" rel="noopener noreferrer"><span class="bag"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 8h14l3 15H2zM7 9V6a5 5 0 0 1 10 0v3h-2V6a3 3 0 0 0-6 0v3z"/></svg><b>0</b></span><span>Cart</span></a>
+  </div>
+  <div class="desktop-main-bar">
+    <a class="logo" href="https://allforpadel.com/en/" rel="noopener noreferrer"><img src="assets/adidas-logo.png" width="79" height="43" alt="adidas Padel"></a>
+    <nav aria-label="Main navigation"><ul><li><a href="https://allforpadel.com/en/110-new-collection" rel="noopener noreferrer">NEW COLLECTION 2027</a></li><li><a href="https://allforpadel.com/en/61-padel" rel="noopener noreferrer">PRODUCTS</a></li><li><a href="https://allforpadel.com/en/inf/259-jugadores-adidas" rel="noopener noreferrer">OUR PLAYERS</a></li><li><a href="https://allforpadel.com/en/blog" rel="noopener noreferrer">NEWS</a></li><li><a href="https://allforpadel.com/en/inf/32-afp-crew" rel="noopener noreferrer">COMMUNITY</a></li><li><a href="https://allforpadel.com/en/inf/160-home" rel="noopener noreferrer">ADIDAS PADEL TOUR</a></li><li><a href="https://allforpadel.com/en/57-outlet" rel="noopener noreferrer">BLACK FRIDAY</a></li></ul></nav>
+    <div class="desktop-actions">
+      <a aria-label="Search" href="https://allforpadel.com/en/module/iqitsearch/searchiqit" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M10 2a8 8 0 1 0 5 14.25L21 22l2-2-5.8-5.7A8 8 0 0 0 10 2zm0 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg></a>
+      <a aria-label="Sign in" href="https://allforpadel.com/en/my-account" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM3 19c0-4 3.5-6 7-6h4c3.5 0 7 2 7 6v3H3z"/></svg></a>
+      <a aria-label="Cart" href="https://allforpadel.com/en/cart?action=show" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 8h14l3 15H2zM7 9V6a5 5 0 0 1 10 0v3h-2V6a3 3 0 0 0-6 0v3z"/></svg></a>
     </div>
-  </footer>
+  </div>
+</header>
+<main id="wrapper">
+  <section class="registration" aria-label="Padel racket registry">
+    <h1 class="visually-hidden">Padel racket registry</h1>
+    <h4>IN ADDITION, FOR EACH REGISTERED RACKET, WE WILL STORE 10KG OF CO2 FOR YOU<br>AS PART OF OUR REFORESTUM COMMITMENT #GREENPADEL</h4>
+    <div class="form-area">
+      <h2>REGISTRATION DATA</h2>
+      <div class="player">
+        <video id="video" aria-label="Music video" playsinline webkit-playsinline loop controls preload="auto" poster="assets/poster.jpg">
+          <source src="assets/rickroll.mp4" type="video/mp4">
+        </video>
+        <div class="player-error" id="player-error" hidden>Video unavailable. <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" rel="noopener noreferrer">Watch on YouTube</a></div>
+      </div>
+      <button id="sound" class="sound-button" type="button" aria-controls="video"><span id="sound-label">PLAY WITH SOUND</span></button>
+      <p class="parody">Parody page — no racket registration or personal data collected. <a href="https://allforpadel.com/en/inf/54-padel-racket-registry" rel="noopener noreferrer">Official registration</a>.</p>
+    </div>
+  </section>
+</main>
+<footer id="footer">
+  <section class="footer-brand">
+    <div>
+      <h2>ALL FOR PADEL OFFICIAL LICENSEE OF ADIDAS FOR PADEL, PICKLEBALL AND BEACH TENNIS</h2>
+      <p>Padel and pickleball are more than just sports: they are a way of life. At All For Padel, we bring these sports to every corner of the world, offering high-quality adidas products that combine innovation, performance, and style.</p>
+      <p>Rackets, paddles, footwear, apparel, and accessories designed to maximize your game and support you every step of your sporting journey, from amateurs to professional players.</p>
+      <p>Join our community and experience padel and pickleball with the passion, technology, and quality that only adidas can offer.</p>
+      <img src="assets/adidas-logo.png" alt="adidas Padel" width="79" height="43">
+    </div>
+  </section>
+  <div class="footer-links">
+    <div class="footer-license"><img src="assets/adidas-logo.png" width="79" height="43" alt="adidas Padel"><p>All For Padel S.L., licensee and exclusive distributor of padel, pickleball and beach tennis products</p></div>
+    <details class="footer-block"><summary>Adidas Padel</summary><ul><li><a href="https://allforpadel.com/en/inf/21-legal-warning" rel="noopener noreferrer">Legal warning</a></li><li><a href="https://allforpadel.com/en/inf/13-purchasing-conditions" rel="noopener noreferrer">Purchasing Conditions</a></li><li><a href="https://allforpadel.com/en/inf/11-privacy-policy" rel="noopener noreferrer">Privacy policy</a></li><li><a href="https://allforpadel.com/en/inf/12-cookies" rel="noopener noreferrer">Cookies</a></li><li><a href="https://allforpadel.com/en/inf/10-secure-payment-methods" rel="noopener noreferrer">Secure payment methods</a></li><li><a href="https://allforpadel.com/en/inf/18-pay-in-installments" rel="noopener noreferrer">pay in installments</a></li><li><a href="https://allforpadel.com/en/inf/212-invoice-request" rel="noopener noreferrer">Request an invoice</a></li></ul></details><details class="footer-block"><summary>More adidas</summary><ul><li><a href="https://allforpadel.com/en/inf/33-faq" rel="noopener noreferrer">FAQ</a></li><li><a href="https://allforpadel.com/en/inf/30-about-us" rel="noopener noreferrer">About us</a></li><li><a href="https://allforpadel.com/en/inf/7-returns" rel="noopener noreferrer">Returns</a></li><li><a href="https://allforpadel.com/en/inf/8-minimum-orders-and-shipments" rel="noopener noreferrer">Minimum orders and shipments</a></li><li><a href="https://allforpadel.com/en/inf/9-information-about-your-order" rel="noopener noreferrer">Information about your order</a></li><li><a href="https://allforpadel.com/en/blog" rel="noopener noreferrer">News</a></li><li><a href="https://allforpadel.com/en/inf/28-afp-academy" rel="noopener noreferrer">AFP Academy</a></li><li><a href="https://allforpadel.com/en/inf/199-courts" rel="noopener noreferrer">adidas courts</a></li></ul></details><details class="footer-block"><summary>Information</summary><ul><li><a href="https://allforpadel.com/en/my-account" rel="noopener noreferrer">My account</a></li><li><a href="https://allforpadel.com/en/inf/27-contact" rel="noopener noreferrer">Contact</a></li><li><a href="https://allforpadel.com/en/inf/32-afp-crew" rel="noopener noreferrer">AFP Crew</a></li><li><a href="https://allforpadel.com/en/inf/26-technologies" rel="noopener noreferrer">Technologies</a></li><li><a href="https://allforpadel.com/en/sitemap" rel="noopener noreferrer">Sitemap</a></li><li><a href="https://www.descuentoestudiante.com/adidaspadel-descuento-estudiante-iframe" rel="noopener noreferrer">Student discount</a></li></ul></details>
+    <details class="footer-block"><summary>Contact us</summary><p>All For Padel<br><a href="tel:+34917371633">+34917371633</a></p><p>Monday to Thursday: 10h–18h<br>Friday: 10h–14h</p></details>
+    <div class="social"><h3>FOLLOW US</h3><a href="https://www.facebook.com/adidaspadel" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/adidaspadel/" rel="noopener noreferrer">Instagram</a> · <a href="https://www.tiktok.com/@allforpadel_" rel="noopener noreferrer">TikTok</a> · <a href="https://www.youtube.com/user/adidaspadel" rel="noopener noreferrer">YouTube</a></div>
+  </div>
+  <div class="copyright">Unofficial parody · <a href="https://allforpadel.com/en/" rel="noopener noreferrer">All For Padel official website</a></div>
+</footer>
+<dialog id="welcome" class="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-description">
+  <div class="consent-header"><img src="assets/adidas-logo.png" width="79" height="43" alt="adidas Padel"></div>
+  <div class="welcome-content">
+    <h2 id="welcome-title">Welcome</h2>
+    <p id="welcome-description">This parody page includes a video with sound. Continue to start the experience. No cookies or personal data are collected.</p>
+    <div class="consent-actions">
+      <button id="welcome-play" class="welcome-play" type="button" autofocus>Continue</button>
+      <button id="welcome-muted" class="welcome-muted" type="button">Continue without sound</button>
+    </div>
+  </div>
+</dialog>
 </body>
 </html>
