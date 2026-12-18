@@ -6,7 +6,6 @@
   const welcome = document.getElementById('welcome');
   const main = document.querySelector('main');
   const playButton = document.getElementById('welcome-play');
-  const mutedButton = document.getElementById('welcome-muted');
 
   function updateButton() {
     label.textContent = !video.paused && !video.muted ? 'MUTE SOUND' : 'PLAY WITH SOUND';
@@ -19,12 +18,12 @@
     main.classList.remove('waiting');
   }
 
-  function playFromStart(muted) {
+  function playFromStart() {
     // All media operations remain in the user-gesture call stack for iOS.
     main.classList.remove('waiting');
     if (welcome.open) welcome.close();
-    video.muted = muted;
-    video.defaultMuted = muted;
+    video.muted = false;
+    video.defaultMuted = false;
     video.volume = 1;
     try { video.currentTime = 0; } catch (_) {}
     const playback = video.play();
@@ -36,8 +35,7 @@
   if (typeof welcome.showModal === 'function') {
     main.classList.add('waiting');
     welcome.showModal();
-    playButton.addEventListener('click', () => playFromStart(false));
-    mutedButton.addEventListener('click', () => playFromStart(true));
+    playButton.addEventListener('click', playFromStart);
     welcome.addEventListener('cancel', (event) => {
       event.preventDefault();
       welcome.close();

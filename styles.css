@@ -66,7 +66,7 @@ video { display: block; width: 100%; height: 100%; object-fit: contain; }
 .welcome h2 { font-size: 16px; margin: 0 0 12px; font-weight: 700; }
 .welcome p { margin: 0 0 20px; font-size: 14px; line-height: 1.55; }
 .consent-actions { display: flex; flex-direction: column; gap: 8px; }
-.welcome-play, .welcome-muted { min-height: 52px; width: 100%; font-size: 14px; font-weight: 700; border: 2px solid #1642e8; border-radius: 3px; color: #151515; background: #fff; touch-action: manipulation; }
+.welcome-play { min-height: 52px; width: 100%; font-size: 14px; font-weight: 700; border: 2px solid #1642e8; border-radius: 3px; color: #151515; background: #fff; touch-action: manipulation; }
 .welcome-play { background: #0737ee; color: #fff; }
 @media (min-width: 992px) {
   .welcome-content { display: grid; grid-template-columns: 1fr 280px; gap: 5px 24px; max-width: 1200px; margin: auto; }
